@@ -79,8 +79,8 @@ def apply_zoom_video(input_path, output_path, target_fps=60):
         # smooth easing (cinematic feel)
         t = t * t * (3 - 2 * t)
 
-        # zoom: 1.2 → 1.0
-        zoom = 1.2 - 0.2 * t
+        # zoom: 1.19 → 1.0
+        zoom = 1.19 - 0.19 * t
 
         frame = zoom_frame(frame, zoom)
 
