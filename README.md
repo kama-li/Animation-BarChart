@@ -6,7 +6,7 @@ It includes ready-to-use templates for animated bar charts, suitable for analyti
 ## ✨ Features
 
 - Generate animated bar charts
-- Automatic styling (colors, grids, labels, legends)
+- Automatic styling (colors, labels)
 - Support for CSV, JPEG, and MP3 inputs
 - Export animated visuals to MP4
 
